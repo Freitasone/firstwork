@@ -1,0 +1,7 @@
+{
+  "name": "Check ativo",
+  "description": "A professional inspection and checklist management system with AI-driven insights, action plans, and automated reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
